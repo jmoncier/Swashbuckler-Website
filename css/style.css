@@ -341,3 +341,82 @@ iframe {
     background: #FFC72C;
     color: #1C2854;
 }
+
+/* 
+    Events Page
+*/
+
+
+#events-container {
+    width: 85%;
+    max-width: 1400px;
+    margin: 50px auto;
+}
+.events-intro {
+    text-align: center;
+    margin-bottom: 60px;
+}
+.events-heading {
+    color: #5068B0;
+    font-size: 34px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+.event-card {
+    display: flex;
+    gap: 30px;
+    background: #F2F2F2;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 40px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.18);
+}
+.event-poster {
+    flex: 0 0 350px;
+}
+.event-poster img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+.placeholder-poster {
+    background: #1C2854;
+    color: white;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-weight: bold;
+    padding: 20px;
+}
+.event-content {
+    padding: 30px;
+    text-align: left;
+}
+.event-content h3 {
+    color: #1C2854;
+    margin-top: 0;
+}
+.event-details {
+    color: #5068B0;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.past-section {
+    margin-top: 80px;
+}
+.past-event {
+    opacity: .85;
+}
+@media (max-width: 900px) {
+    .event-card {
+        flex-direction: column;
+    }
+    .event-poster {
+        flex: auto;
+    }
+    .event-content {
+        text-align: center;
+    }
