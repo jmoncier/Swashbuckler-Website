@@ -144,7 +144,6 @@ footer h2 { font-size: 28px; margin: 0 0 15px; }
 }
 
 /*music.css*/
-
 #media-container .media {
     display: flex;
     flex-direction: row;
@@ -155,6 +154,9 @@ footer h2 { font-size: 28px; margin: 0 0 15px; }
     padding: 20px;
     box-sizing: border-box;
 }
+
+
+
 article#music-left{
     flex:1;
     min-width: 0;
@@ -167,6 +169,7 @@ article#music-left{
     box-sizing: border-box;
     
 }
+
 article#music-right{
     padding: 20px;
     flex: 2;
@@ -177,18 +180,23 @@ article#music-right{
     border-radius: 10px;
     box-shadow: 0 5px 18px rgba(0,0,0,.18);
     box-sizing: border-box;
+
 }
 #music-right a {
     text-decoration: none;
     color: #5068B0;
 }
+
 ul#music-list {
     list-style: none;
-    padding-left: 0;  
+    padding-left: 0;
+    
 }
+
 ul#music-list li {
     margin-top: 12px;
 }
+
 ul#music-list a {
     text-decoration: none;
     color: #5068B0;
@@ -197,12 +205,15 @@ ul#music-list a:hover {
     text-decoration: underline;
     color: black;
 }
+
 #music-container {
     width: 70%;
     max-width: 1500px;
     margin: 30px auto;
     padding: 20px;
     box-sizing: border-box;
+    
+
 }
 #music-right iframe {
     width: 100%;
@@ -221,21 +232,23 @@ ul#music-list a:hover {
         gap: 10px;
         padding: 10px;
     }
+
     article#music-left {
         flex: 1;
         padding: 10px;
         font-size: 12px;
     }
+
     article#music-right {
         flex: 2;
         padding: 10px;
         font-size: 12px;
     }
+
     #music-container {
         width: 95%;
     }
 }
-
 
 /* 
     Events Page
@@ -322,8 +335,8 @@ ul#music-list a:hover {
 
 /* Contact Banner */
 .contact-hero {
-    background: #1C2854;
-    color: white;
+    background: white;
+    color: #5068B0;
     padding: 65px 30px;
     text-align: center;
 }
