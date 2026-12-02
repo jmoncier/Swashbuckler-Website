@@ -122,7 +122,7 @@ footer h2 { font-size: 28px; margin: 0 0 15px; }
 }
 
 /* Mobile Screens */
-@media (max-width: 600px) {
+@media (max-width: 768x) {
     nav a { font-size: 15px; }
     .banner { width: 55%; }
     section { padding: 60px 20px; }
@@ -145,36 +145,50 @@ footer h2 { font-size: 28px; margin: 0 0 15px; }
 
 /*music.css*/
 
+#media-container .media {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+}
 article#music-left{
+    flex:1;
+    min-width: 0;
     text-align: left;
     padding: 10px;
-    float: left;
-    width: 35%;
-    padding-left: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.18);
+    box-sizing: border-box;
+    
 }
-
 article#music-right{
-    padding: 10px;
-    float: right;
-    width: 55%;
+    padding: 20px;
+    flex: 2;
+    min-width: 0;
+    max-width: 1200px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.18);
+    box-sizing: border-box;
 }
 #music-right a {
     text-decoration: none;
     color: #5068B0;
 }
-section::after {
-    content: "";
-    display: table;
-    clear: both;
-}
 ul#music-list {
     list-style: none;
+    padding-left: 0;  
 }
-
 ul#music-list li {
     margin-top: 12px;
 }
-
 ul#music-list a {
     text-decoration: none;
     color: #5068B0;
@@ -183,18 +197,43 @@ ul#music-list a:hover {
     text-decoration: underline;
     color: black;
 }
-
 #music-container {
     width: 70%;
     max-width: 1500px;
-    margin: 50px auto;
-    padding: 50px;
-    background-color: #F2F2F2;
-
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
 }
-iframe {
-    width: 640px;
-    height: 360px;
+#music-right iframe {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border: none;
+ }
+#media-container {
+    background-color: #f2f2f2;
+}
+@media screen and (max-width: 768px) {
+    #media-container .media {
+        flex-direction: row;
+        flex-wrap: nowrap;
+        gap: 10px;
+        padding: 10px;
+    }
+    article#music-left {
+        flex: 1;
+        padding: 10px;
+        font-size: 12px;
+    }
+    article#music-right {
+        flex: 2;
+        padding: 10px;
+        font-size: 12px;
+    }
+    #music-container {
+        width: 95%;
+    }
 }
 
 
