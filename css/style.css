@@ -225,7 +225,7 @@ ul#music-list a:hover {
 #media-container {
     background-color: #f2f2f2;
 }
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1450px) {
     #media-container .media {
         flex-direction: row;
         flex-wrap: nowrap;
