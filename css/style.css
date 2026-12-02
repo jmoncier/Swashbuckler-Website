@@ -144,7 +144,7 @@ footer h2 { font-size: 28px; margin: 0 0 15px; }
 }
 
 /*music.css*/
-#media-container .media {
+#music-container .media {
     display: flex;
     flex-direction: row;
     flex-wrap: nowrap;
