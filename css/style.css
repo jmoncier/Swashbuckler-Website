@@ -222,11 +222,11 @@ ul#music-list a:hover {
     height: auto;
     border: none;
  }
-#media-container {
+#music-container {
     background-color: #f2f2f2;
 }
 @media screen and (max-width: 768px) {
-    #media-container .media {
+    #music-container .media {
         flex-direction: row;
         flex-wrap: nowrap;
         gap: 10px;
